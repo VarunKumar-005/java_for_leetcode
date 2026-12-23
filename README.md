@@ -1,5 +1,4 @@
-# 🚀 Crack Interviews with Confidence – DSA Notes by Varun
-
+# 🚀 Crack Interviews with Confidence – DSA Notes
 > **“Small steps every day beat random big jumps.”**  
 > Welcome to your friendly DSA prep zone where we learn, revise, and grow together! 🌱💡
 
